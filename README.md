@@ -1,6 +1,6 @@
 # cordova-outsystems-sociallogins
 
-This plugin is SUPPORTED by OutSystems. Customers entitled to Support Services may obtain assistance through Support.
+:warning: This plugin is UNSUPPORTED by OutSystems as of November 30th, 2026.
   
 ## Installation
 
